@@ -1,9 +1,9 @@
 <?php
 
-$servername = getenv('DB_HOST');
-$username   = getenv('DB_USER');
-$password   = getenv('DB_PASSWORD');
-$dbname     = getenv('DB_NAME');
+$servername = getenv('mysql -h mysqldb.cp0a8wmwo2zm.us-east-2.rds.amazonaws.com -u admin -p');
+$username   = getenv('admin');
+$password   = getenv('admin123');
+$dbname     = getenv('foodbank');
 
 $conn = mysqli_connect(
     $servername,
