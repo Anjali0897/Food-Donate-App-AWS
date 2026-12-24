@@ -1,0 +1,15 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: food-app}
+spec:
+  selector: {matchLabels: {app: food-app}}
+  template:
+    metadata: {labels: {app: food-app}}
+    spec:
+      containers:
+      - name: app
+        image: ACCOUNT_ID.dkr.ecr.us-east-2.amazonaws.com/food-bank:app-1
+        ports: [{containerPort: 80}]
+        envFrom: [{configMapRef: {name: food-config}}, {secretRef: {name: food-secret}}]
+        resources: {requests: {cpu: 100m, memory: 128Mi}, limits: {cpu: 300m, memory: 256Mi}}
+        readinessProbe: {httpGet: {path: /food-donation-facts.html, port: 80}}

@@ -1,0 +1,4 @@
+<?php require __DIR__.'/config.php'; $t=token();  ?>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Share food, waste less | Food Bank</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/home.css"></head><body><nav><a href="/">Home</a><a href="/donate-food.php">Donate</a><a href="/find-donor.php">Find donors</a><a href="/food-donation-facts.html">Facts</a><a href="/food-donation-chart.html">Chart</a><a href="/bmi/">BMI</a><a href="/caloriecalculator/">Calories</a><a href="/weightconverter/">Weight</a><a href="/maps/">Map</a></nav><main><h1>Share food, waste less</h1>
+<p>Donate spare food or find a donor near you.</p><p class="cta"><a href="/donate-food.php">Donate food</a></p><p><a href="/signup.php">Volunteer sign up</a></p>
+</main></body></html>

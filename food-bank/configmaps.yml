@@ -1,0 +1,4 @@
+apiVersion: v1
+kind: ConfigMap
+metadata: {name: food-config}
+data: {DB_HOST: food-db, DB_NAME: foodbank}

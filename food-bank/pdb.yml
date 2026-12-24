@@ -1,0 +1,4 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata: {name: food-app}
+spec: {maxUnavailable: 1, selector: {matchLabels: {app: food-app}}}

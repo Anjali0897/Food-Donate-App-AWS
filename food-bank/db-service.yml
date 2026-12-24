@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Service
+metadata: {name: food-db}
+spec:
+  selector: {app: food-db}
+  ports: [{port: 3306}]
+  clusterIP: None
